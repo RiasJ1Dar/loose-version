@@ -1,0 +1,15 @@
+[package]
+name = "loose-version"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT OR Apache-2.0"
+description = "Compare loose, non-semver version strings the way tool vendors actually write them: 25.0.5.0 == 25.0.5, v1.139.0 == 1.139.0, +build breaks ties. No dependencies."
+repository = "https://github.com/RiasJ1Dar/loose-version"
+documentation = "https://docs.rs/loose-version"
+readme = "README.en.md"
+keywords = ["version", "compare", "semver", "update", "no-std"]
+categories = ["parsing", "development-tools"]
+include = ["src/**/*", "README.en.md", "README.md", "LICENSE-MIT", "LICENSE-APACHE", "CHANGELOG.md"]
+
+[dependencies]
